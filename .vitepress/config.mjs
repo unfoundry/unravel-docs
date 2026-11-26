@@ -1,7 +1,8 @@
 import { defineConfig } from 'vitepress';
+import { withMermaid } from 'vitepress-plugin-mermaid';
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default withMermaid(defineConfig({
   title: 'Unravel',
   description: 'Client-side zero-trust tabular data ingestion, validation, and normalization platform',
   base: process.env.BASE_PATH || '/unravel-docs/',
@@ -105,5 +106,5 @@ export default defineConfig({
       copyright: 'Copyright © 2026 Unravel / Unfoundry'
     }
   }
-});
+}));
 
