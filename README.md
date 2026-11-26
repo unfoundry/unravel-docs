@@ -44,3 +44,7 @@ Welcome to the comprehensive documentation suite for **Unravel** — the client-
 - **Documentation Portal (`unravel-docs`)**: VitePress documentation portal published via GitHub Pages.
 
 _This project was developed with AI Assisted Coding_
+
+## License
+
+GNU General Public License Copyright &copy; 2026 Unravel / Unfoundry.
